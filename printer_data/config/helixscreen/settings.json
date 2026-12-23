@@ -107,6 +107,7 @@
           "label": "Unload"
         }
       },
+      "enclosure_style": 0,
       "extra_sensors": {},
       "fans": {
         "chamber": "fan_generic BedFans",
